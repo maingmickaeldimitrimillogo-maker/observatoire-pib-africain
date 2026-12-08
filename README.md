@@ -63,3 +63,13 @@ Réalisé avec Power BI à partir des données de la Banque mondiale (World Deve
 **MILLOGO Mike**  
 Étudiant en Sciences de la Population – ISSP / Université Joseph Ki-Zerbo  
 Burkina Faso
+
+## Aperçu du tableau de bord
+
+### Page 1 – Vue d'ensemble du PIB africain
+
+![Vue d'ensemble du PIB africain](capture_page_1.png)
+
+### Page 2 – Comparaisons économiques
+
+![Comparaisons économiques](capture_page_2.png)
