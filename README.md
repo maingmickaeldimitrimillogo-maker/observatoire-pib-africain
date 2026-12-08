@@ -60,7 +60,7 @@ Réalisé avec Power BI à partir des données de la Banque mondiale (World Deve
 
 ## Auteur
 
-**MILLOGO Mike**  
+**MILLOGO Maing Mickaël Dimitri**  
 Étudiant en Sciences de la Population – ISSP / Université Joseph Ki-Zerbo  
 Burkina Faso
 
