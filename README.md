@@ -68,8 +68,8 @@ Burkina Faso
 
 ### Page 1 – Vue d'ensemble du PIB africain
 
-![Vue d'ensemble du PIB africain](capture_page_1.png)
+![Vue d'ensemble du PIB africain](Capture_page_1.png)
 
 ### Page 2 – Comparaisons économiques
 
-![Comparaisons économiques](capture_page_2.png)
+![Comparaisons économiques](Capture_page_2.png)
